@@ -1,19 +1,118 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-01T11:29:37Z",
-  "latestDate": "2026-11-30",
+  "updatedAtUtc": "2026-12-02T17:59:46Z",
+  "latestDate": "2026-12-02",
   "stats": {
-    "totalDays": 94,
+    "totalDays": 96,
     "stageCounts": {
       "1": 62,
-      "2": 26,
+      "2": 28,
       "3": 6,
       "4": 0
     },
     "transitionCount": 15,
-    "fullChainDays": 4
+    "fullChainDays": 5
   },
   "entries": [
+    {
+      "date": "2026-12-02",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 2,
+      "streakDays": 4,
+      "stressScore": 15,
+      "stressDelta": -8,
+      "stressPartial": true,
+      "hasDealerData": true,
+      "headline": "连续第 4 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 15/100（较前日 -8）。",
+      "drivers": [
+        "波动率与期限：VIX 18.36、VVIX 88.6，VIX/VIX3M=0.90（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.31（DSPX 37.9）；当日 CBOE Put/Call 统计缺失。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7425.4) 4 点，SPX GEX -3.5$B、Dealer Gamma -0.47$B、Net Delta 流 +309.1$B，处于负 Gamma 加速区。",
+        "较前日解除红线：VIX9D/VIX超短端倒挂。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [
+        "VIX9D/VIX超短端倒挂"
+      ],
+      "metrics": {
+        "spx": 7421.12,
+        "spxChgPct": 0.23,
+        "nvda": 152.38,
+        "vix": 18.36,
+        "vvix": 88.62,
+        "vixVxv": 0.902,
+        "vix9dVix": 0.967,
+        "vixeqVix": 2.31,
+        "dspx": 37.88,
+        "skew": 152.58,
+        "pcEquity": null,
+        "pcTotal": null,
+        "pcIndex": null,
+        "spxGex": -3.48,
+        "dealerGamma": -0.47,
+        "netDelta": 309.1,
+        "gammaFlip": 7425.4
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 2,
+      "streakDays": 3,
+      "stressScore": 23,
+      "stressDelta": -4,
+      "stressPartial": true,
+      "hasDealerData": false,
+      "headline": "连续第 3 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 23/100（较前日 -4）。",
+      "drivers": [
+        "波动率与期限：VIX 19.26、VVIX 89.9，VIX/VIX3M=0.93（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.21（DSPX 37.9）；CBOE 个股/全市场/指数 P/C 为 0.56 / 0.88 / 1.10。",
+        "口径说明：该日为免费历史回填日，不含 SPX 期权链做市商分项，压力分按 70 分非做市商维度归一化。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂"
+      ],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7404.2,
+        "spxChgPct": 0.81,
+        "nvda": 156.67,
+        "vix": 19.26,
+        "vvix": 89.93,
+        "vixVxv": 0.927,
+        "vix9dVix": 1.008,
+        "vixeqVix": 2.21,
+        "dspx": 37.88,
+        "skew": 152.58,
+        "pcEquity": 0.56,
+        "pcTotal": 0.88,
+        "pcIndex": 1.1,
+        "spxGex": null,
+        "dealerGamma": null,
+        "netDelta": null,
+        "gammaFlip": null
+      },
+      "verification": {
+        "spxRet1d": 0.23,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-11-30",
       "stage": 2,
@@ -59,7 +158,7 @@
         "gammaFlip": 7237.0
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.81,
         "spxRet5d": null
       }
     },
@@ -235,7 +334,7 @@
       },
       "verification": {
         "spxRet1d": -0.25,
-        "spxRet5d": null
+        "spxRet5d": 3.06
       }
     },
     {
@@ -299,7 +398,7 @@
       },
       "verification": {
         "spxRet1d": -0.5,
-        "spxRet5d": null
+        "spxRet5d": 2.31
       }
     },
     {

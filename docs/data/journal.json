@@ -1,19 +1,66 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-02T17:59:46Z",
-  "latestDate": "2026-12-02",
+  "updatedAtUtc": "2026-12-03T21:59:01Z",
+  "latestDate": "2026-12-03",
   "stats": {
-    "totalDays": 96,
+    "totalDays": 97,
     "stageCounts": {
       "1": 62,
-      "2": 28,
+      "2": 29,
       "3": 6,
       "4": 0
     },
     "transitionCount": 15,
-    "fullChainDays": 5
+    "fullChainDays": 6
   },
   "entries": [
+    {
+      "date": "2026-12-03",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 2,
+      "streakDays": 5,
+      "stressScore": 19,
+      "stressDelta": 5,
+      "stressPartial": true,
+      "hasDealerData": true,
+      "headline": "连续第 5 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 19/100（较前日 +5）。",
+      "drivers": [
+        "波动率与期限：VIX 18.46、VVIX 88.2，VIX/VIX3M=0.91（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.28（DSPX 37.9）；当日 CBOE Put/Call 统计缺失。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7422.0) 16 点，SPX GEX -16.1$B、Dealer Gamma -2.18$B、Net Delta 流 +33.3$B，处于负 Gamma 加速区。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7405.98,
+        "spxChgPct": 0.06,
+        "nvda": 150.57,
+        "vix": 18.46,
+        "vvix": 88.18,
+        "vixVxv": 0.909,
+        "vix9dVix": 0.975,
+        "vixeqVix": 2.28,
+        "dspx": 37.91,
+        "skew": 152.8,
+        "pcEquity": null,
+        "pcTotal": null,
+        "pcIndex": null,
+        "spxGex": -16.12,
+        "dealerGamma": -2.18,
+        "netDelta": 33.3,
+        "gammaFlip": 7422.0
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-02",
       "stage": 2,
@@ -23,15 +70,15 @@
       "stageChanged": false,
       "prevStage": 2,
       "streakDays": 4,
-      "stressScore": 15,
-      "stressDelta": -8,
-      "stressPartial": true,
+      "stressScore": 14,
+      "stressDelta": -9,
+      "stressPartial": false,
       "hasDealerData": true,
-      "headline": "连续第 4 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 15/100（较前日 -8）。",
+      "headline": "连续第 4 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 14/100（较前日 -9）。",
       "drivers": [
-        "波动率与期限：VIX 18.36、VVIX 88.6，VIX/VIX3M=0.90（正常升水）。",
-        "离散与期权流量：VIXEQ/VIX=2.31（DSPX 37.9）；当日 CBOE Put/Call 统计缺失。",
-        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7425.4) 4 点，SPX GEX -3.5$B、Dealer Gamma -0.47$B、Net Delta 流 +309.1$B，处于负 Gamma 加速区。",
+        "波动率与期限：VIX 18.38、VVIX 87.0，VIX/VIX3M=0.91（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.29（DSPX 37.9）；CBOE 个股/全市场/指数 P/C 为 0.55 / 0.81 / 1.00。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7425.4) 24 点，SPX GEX -3.5$B、Dealer Gamma -0.47$B、Net Delta 流 +309.1$B，处于负 Gamma 加速区。",
         "较前日解除红线：VIX9D/VIX超短端倒挂。"
       ],
       "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
@@ -41,26 +88,26 @@
         "VIX9D/VIX超短端倒挂"
       ],
       "metrics": {
-        "spx": 7421.12,
-        "spxChgPct": 0.23,
-        "nvda": 152.38,
-        "vix": 18.36,
-        "vvix": 88.62,
-        "vixVxv": 0.902,
-        "vix9dVix": 0.967,
-        "vixeqVix": 2.31,
-        "dspx": 37.88,
-        "skew": 152.58,
-        "pcEquity": null,
-        "pcTotal": null,
-        "pcIndex": null,
+        "spx": 7401.26,
+        "spxChgPct": -0.04,
+        "nvda": 151.72,
+        "vix": 18.38,
+        "vvix": 86.95,
+        "vixVxv": 0.908,
+        "vix9dVix": 0.966,
+        "vixeqVix": 2.29,
+        "dspx": 37.91,
+        "skew": 152.8,
+        "pcEquity": 0.55,
+        "pcTotal": 0.81,
+        "pcIndex": 1.0,
         "spxGex": -3.48,
         "dealerGamma": -0.47,
         "netDelta": 309.1,
         "gammaFlip": 7425.4
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.06,
         "spxRet5d": null
       }
     },
@@ -109,7 +156,7 @@
         "gammaFlip": null
       },
       "verification": {
-        "spxRet1d": 0.23,
+        "spxRet1d": -0.04,
         "spxRet5d": null
       }
     },
@@ -277,7 +324,7 @@
       },
       "verification": {
         "spxRet1d": 1.6,
-        "spxRet5d": null
+        "spxRet5d": 3.11
       }
     },
     {
@@ -334,7 +381,7 @@
       },
       "verification": {
         "spxRet1d": -0.25,
-        "spxRet5d": 3.06
+        "spxRet5d": 2.78
       }
     },
     {

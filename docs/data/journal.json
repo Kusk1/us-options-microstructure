@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-03T21:59:01Z",
+  "updatedAtUtc": "2026-12-04T11:26:20Z",
   "latestDate": "2026-12-03",
   "stats": {
     "totalDays": 97,
@@ -23,15 +23,15 @@
       "stageChanged": false,
       "prevStage": 2,
       "streakDays": 5,
-      "stressScore": 19,
-      "stressDelta": 5,
-      "stressPartial": true,
+      "stressScore": 14,
+      "stressDelta": 0,
+      "stressPartial": false,
       "hasDealerData": true,
-      "headline": "连续第 5 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 19/100（较前日 +5）。",
+      "headline": "连续第 5 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 14/100（较前日 0）。",
       "drivers": [
         "波动率与期限：VIX 18.46、VVIX 88.2，VIX/VIX3M=0.91（正常升水）。",
-        "离散与期权流量：VIXEQ/VIX=2.28（DSPX 37.9）；当日 CBOE Put/Call 统计缺失。",
-        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7422.0) 16 点，SPX GEX -16.1$B、Dealer Gamma -2.18$B、Net Delta 流 +33.3$B，处于负 Gamma 加速区。"
+        "离散与期权流量：VIXEQ/VIX=2.34（DSPX 39.0）；CBOE 个股/全市场/指数 P/C 为 0.47 / 0.80 / 0.93。",
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7204.7) 201 点，SPX GEX -0.0$B、Dealer Gamma -0.00$B、Net Delta 流 -5.3$B，处于正 Gamma 阻尼区。"
       ],
       "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
       "redLines": [],
@@ -45,16 +45,16 @@
         "vvix": 88.18,
         "vixVxv": 0.909,
         "vix9dVix": 0.975,
-        "vixeqVix": 2.28,
-        "dspx": 37.91,
-        "skew": 152.8,
-        "pcEquity": null,
-        "pcTotal": null,
-        "pcIndex": null,
-        "spxGex": -16.12,
-        "dealerGamma": -2.18,
-        "netDelta": 33.3,
-        "gammaFlip": 7422.0
+        "vixeqVix": 2.34,
+        "dspx": 39.01,
+        "skew": 155.07,
+        "pcEquity": 0.47,
+        "pcTotal": 0.8,
+        "pcIndex": 0.93,
+        "spxGex": -0.03,
+        "dealerGamma": -0.0,
+        "netDelta": -5.27,
+        "gammaFlip": 7204.7
       },
       "verification": {
         "spxRet1d": null,

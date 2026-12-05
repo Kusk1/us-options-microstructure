@@ -1,19 +1,71 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-04T11:26:20Z",
-  "latestDate": "2026-12-03",
+  "updatedAtUtc": "2026-12-05T04:03:53Z",
+  "latestDate": "2026-12-04",
   "stats": {
-    "totalDays": 97,
+    "totalDays": 98,
     "stageCounts": {
       "1": 62,
-      "2": 29,
+      "2": 30,
       "3": 6,
       "4": 0
     },
     "transitionCount": 15,
-    "fullChainDays": 6
+    "fullChainDays": 7
   },
   "entries": [
+    {
+      "date": "2026-12-04",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 2,
+      "streakDays": 6,
+      "stressScore": 28,
+      "stressDelta": 14,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "连续第 6 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 28/100（较前日 +14）。",
+      "drivers": [
+        "波动率与期限：VIX 21.67、VVIX 101.4，VIX/VIX3M=0.96（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.11（DSPX 40.2）；CBOE 个股/全市场/指数 P/C 为 0.64 / 0.91 / 1.08。",
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7293.3) 4 点，SPX GEX +0.6$B、Dealer Gamma +0.08$B、Net Delta 流 +1.2$B，处于正 Gamma 阻尼区。",
+        "新增触发红线：VIX9D/VIX超短端倒挂。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂"
+      ],
+      "newlyTriggered": [
+        "VIX9D/VIX超短端倒挂"
+      ],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7297.07,
+        "spxChgPct": -1.47,
+        "nvda": 138.81,
+        "vix": 21.67,
+        "vvix": 101.44,
+        "vixVxv": 0.961,
+        "vix9dVix": 1.041,
+        "vixeqVix": 2.11,
+        "dspx": 40.19,
+        "skew": 152.23,
+        "pcEquity": 0.64,
+        "pcTotal": 0.91,
+        "pcIndex": 1.08,
+        "spxGex": 0.59,
+        "dealerGamma": 0.08,
+        "netDelta": 1.2,
+        "gammaFlip": 7293.3
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-03",
       "stage": 2,
@@ -57,7 +109,7 @@
         "gammaFlip": 7204.7
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": -1.47,
         "spxRet5d": null
       }
     },
@@ -261,7 +313,7 @@
       },
       "verification": {
         "spxRet1d": 0.65,
-        "spxRet5d": null
+        "spxRet5d": -0.01
       }
     },
     {

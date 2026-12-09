@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.1.0",
-  "asOfDate": "2026-12-07",
-  "fetchedAtUtc": "2026-12-08T08:00:44Z",
-  "spxSpot": 7222.54,
-  "stressScore": 32,
+  "asOfDate": "2026-12-08",
+  "fetchedAtUtc": "2026-12-09T07:28:24Z",
+  "spxSpot": 7257.08,
+  "stressScore": 31,
   "stressPartial": false,
   "regime": {
     "stage": 2,
@@ -12,23 +12,23 @@
     "macroDefense": false
   },
   "dailyBrief": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "stage": 2,
     "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
     "color": "amber",
     "macroDefense": false,
     "stageChanged": false,
     "prevStage": 2,
-    "streakDays": 7,
-    "stressScore": 32,
-    "stressDelta": 4,
+    "streakDays": 8,
+    "stressScore": 31,
+    "stressDelta": -1,
     "stressPartial": false,
     "hasDealerData": true,
-    "headline": "连续第 7 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 32/100（较前日 +4）。",
+    "headline": "连续第 8 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 31/100（较前日 -1）。",
     "drivers": [
-      "波动率与期限：VIX 23.26、VVIX 105.6，VIX/VIX3M=0.98（正常升水）。",
-      "离散与期权流量：VIXEQ/VIX=2.05（DSPX 41.7）；CBOE 个股/全市场/指数 P/C 为 0.60 / 0.92 / 1.03。",
-      "做市商敞口（期权链自算）：SPX GEX +0.1$B、Dealer Gamma +0.01$B、Net Delta 流 +2.2$B，处于正 Gamma 阻尼区。"
+      "波动率与期限：VIX 21.83、VVIX 100.8，VIX/VIX3M=0.96（正常升水）。",
+      "离散与期权流量：VIXEQ/VIX=2.14（DSPX 41.4）；CBOE 个股/全市场/指数 P/C 为 0.61 / 0.92 / 1.11。",
+      "做市商敞口（期权链自算）：SPX GEX +0.0$B、Dealer Gamma +0.01$B、Net Delta 流 -13.7$B，处于正 Gamma 阻尼区。"
     ],
     "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
     "redLines": [
@@ -37,22 +37,22 @@
     "newlyTriggered": [],
     "clearedRedLines": [],
     "metrics": {
-      "spx": 7222.54,
-      "spxChgPct": -1.02,
-      "nvda": 130.87,
-      "vix": 23.26,
-      "vvix": 105.57,
-      "vixVxv": 0.977,
-      "vix9dVix": 1.091,
-      "vixeqVix": 2.05,
-      "dspx": 41.68,
-      "skew": 146.93,
-      "pcEquity": 0.6,
+      "spx": 7257.08,
+      "spxChgPct": 0.48,
+      "nvda": 129.86,
+      "vix": 21.83,
+      "vvix": 100.78,
+      "vixVxv": 0.957,
+      "vix9dVix": 1.071,
+      "vixeqVix": 2.14,
+      "dspx": 41.37,
+      "skew": 145.27,
+      "pcEquity": 0.61,
       "pcTotal": 0.92,
-      "pcIndex": 1.03,
-      "spxGex": 0.05,
+      "pcIndex": 1.11,
+      "spxGex": 0.04,
       "dealerGamma": 0.01,
-      "netDelta": 2.2,
+      "netDelta": -13.72,
       "gammaFlip": null
     },
     "verification": {
@@ -61,42 +61,36 @@
     }
   },
   "values": {
-    "vixeqVix": 2.05,
-    "dspx": 41.68,
-    "nvda": 130.87,
-    "vix": 23.26,
-    "vvix": 105.57,
-    "vixVxv": 0.977,
-    "vix9dVix": 1.091,
-    "skew": 146.93,
-    "pcEquity": 0.6,
+    "vixeqVix": 2.14,
+    "dspx": 41.37,
+    "nvda": 129.86,
+    "vix": 21.83,
+    "vvix": 100.78,
+    "vixVxv": 0.957,
+    "vix9dVix": 1.071,
+    "skew": 145.27,
+    "pcEquity": 0.61,
     "pcTotal": 0.92,
-    "pcIndex": 1.03,
-    "spxGex": 0.05,
+    "pcIndex": 1.11,
+    "spxGex": 0.04,
     "dealerGamma": 0.01,
-    "netDelta": 2.2
+    "netDelta": -13.72
   },
   "aux": {
-    "vixeq": 47.75,
-    "vix9d": 25.38,
-    "vix3m": 23.8,
-    "spx": 7222.54,
+    "vixeq": 46.69,
+    "vix9d": 23.37,
+    "vix3m": 22.82,
+    "spx": 7257.08,
     "gammaFlip": null,
     "callWall": 7675,
     "putWall": 6750,
     "callGex": 0.08,
-    "putGex": -0.03,
+    "putGex": -0.04,
     "gexPer1PtM": 0.6,
-    "validContracts": 15336,
-    "totalContracts": 21035
+    "validContracts": 16090,
+    "totalContracts": 20570
   },
   "strikeProfile": [
-    {
-      "strike": 6725,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
-    },
     {
       "strike": 6750,
       "callGex": 0.0,
@@ -310,8 +304,8 @@
     {
       "strike": 7625,
       "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "putGex": 0.0,
+      "netGex": 0.0
     },
     {
       "strike": 7650,
@@ -336,85 +330,97 @@
       "callGex": 0.0,
       "putGex": -0.0,
       "netGex": -0.0
+    },
+    {
+      "strike": 7750,
+      "callGex": 0.0,
+      "putGex": -0.0,
+      "netGex": -0.0
+    },
+    {
+      "strike": 7775,
+      "callGex": 0.0,
+      "putGex": 0.0,
+      "netGex": 0.0
     }
   ],
   "provenance": {
     "vixeqVix": {
-      "value": 2.05,
+      "value": 2.14,
       "unit": "x",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "派生：CBOE VIXEQ ÷ OpenBB ^VIX",
       "kind": "derived",
       "status": "ok",
-      "note": "VIXEQ=47.75 / VIX=23.26"
+      "note": "VIXEQ=46.69 / VIX=21.83"
     },
     "dspx": {
-      "value": 41.68,
+      "value": 41.37,
       "unit": "点",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "CBOE Official CSV (DSPX)",
       "kind": "official",
       "status": "ok",
       "note": "Cboe S&P 500 30日离散度指数"
     },
     "nvda": {
-      "value": 130.87,
+      "value": 129.86,
       "unit": "USD",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB (NVDA via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "权重科技龙头风向标收盘价"
     },
     "vix": {
-      "value": 23.26,
+      "value": 21.83,
       "unit": "点",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB (^VIX via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "30天基准恐慌指数收盘值"
     },
     "vvix": {
-      "value": 105.57,
+      "value": 100.78,
       "unit": "点",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB (^VVIX via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "VIX 期权隐含波动率（波动率的波动率）"
     },
     "vixVxv": {
-      "value": 0.977,
+      "value": 0.957,
       "unit": "x",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "派生：OpenBB ^VIX ÷ ^VIX3M (VXV)",
       "kind": "derived",
       "status": "ok",
-      "note": "VIX=23.26 / VIX3M=23.8"
+      "note": "VIX=21.83 / VIX3M=22.82"
     },
     "vix9dVix": {
-      "value": 1.091,
+      "value": 1.071,
       "unit": "x",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "派生：OpenBB ^VIX9D ÷ ^VIX",
       "kind": "derived",
       "status": "ok",
-      "note": "VIX9D=25.38 / VIX=23.26"
+      "note": "VIX9D=23.37 / VIX=21.83"
     },
     "skew": {
-      "value": 146.93,
+      "value": 145.27,
       "unit": "点",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB (^SKEW via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "CBOE 标普尾部风险偏度指数"
     },
     "pcEquity": {
-      "value": 0.6,
+      "value": 0.61,
       "unit": "比值",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
@@ -423,25 +429,25 @@
     "pcTotal": {
       "value": 0.92,
       "unit": "比值",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
       "note": "官方全市场汇总 Put/Call 成交量比"
     },
     "pcIndex": {
-      "value": 1.03,
+      "value": 1.11,
       "unit": "比值",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
       "note": "官方指数 Put/Call 成交量比"
     },
     "spxGex": {
-      "value": 0.05,
+      "value": 0.04,
       "unit": "$B / 1%变动",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB ^SPX 期权链 → Black-Scholes 自算",
       "kind": "model_estimate",
       "status": "ok",
@@ -450,16 +456,16 @@
     "dealerGamma": {
       "value": 0.01,
       "unit": "$B / 10点变动",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB ^SPX 期权链 → Black-Scholes 自算",
       "kind": "model_estimate",
       "status": "ok",
       "note": "每 10 点 SPX 变动的做市商 Gamma 美元敞口估算"
     },
     "netDelta": {
-      "value": 2.2,
+      "value": -13.72,
       "unit": "$B 名义流",
-      "obsDate": "2026-12-07",
+      "obsDate": "2026-12-08",
       "source": "OpenBB ^SPX 期权链 → 当日成交量加权 Delta 流",
       "kind": "model_estimate",
       "status": "ok",

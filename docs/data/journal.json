@@ -1,19 +1,74 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-09T07:28:24Z",
-  "latestDate": "2026-12-08",
+  "updatedAtUtc": "2026-12-10T11:02:38Z",
+  "latestDate": "2026-12-09",
   "stats": {
-    "totalDays": 100,
+    "totalDays": 101,
     "stageCounts": {
       "1": 62,
       "2": 32,
-      "3": 6,
+      "3": 7,
       "4": 0
     },
-    "transitionCount": 15,
-    "fullChainDays": 9
+    "transitionCount": 16,
+    "fullChainDays": 10
   },
   "entries": [
+    {
+      "date": "2026-12-09",
+      "stage": 3,
+      "stageTitle": "阶段三：负反馈翻转与 Vanna 踩踏加速期",
+      "color": "red",
+      "macroDefense": false,
+      "stageChanged": true,
+      "prevStage": 2,
+      "streakDays": 1,
+      "stressScore": 41,
+      "stressDelta": 10,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "阶段拐点：由阶段二升级至「阶段三：负反馈翻转与 Vanna 踩踏加速期」，综合压力 41/100（较前日 +10）。",
+      "drivers": [
+        "波动率与期限：VIX 20.73、VVIX 99.3，VIX/VIX3M=0.94（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.21（DSPX 40.6）；CBOE 个股/全市场/指数 P/C 为 0.62 / 0.99 / 1.11。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7389.0) 131 点，SPX GEX -58.8$B、Dealer Gamma -8.09$B、Net Delta 流 -11.8$B，处于负 Gamma 加速区。",
+        "新增触发红线：Dealer Gamma深度负值、SPX GEX深度负值。"
+      ],
+      "watchNext": "双向拐点：向上升级风险盯「指数 P/C 站稳 1.25 / 个股 P/C 破 0.80 / Dealer Gamma 击穿 -8.6B」；向下止跌修复盯「VVIX 跌回 110 下方 + VIX/VIX3M 回到 1.00 以下」。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂",
+        "SPX GEX深度负值",
+        "Dealer Gamma深度负值"
+      ],
+      "newlyTriggered": [
+        "Dealer Gamma深度负值",
+        "SPX GEX深度负值"
+      ],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7258.07,
+        "spxChgPct": 0.01,
+        "nvda": 132.82,
+        "vix": 20.73,
+        "vvix": 99.33,
+        "vixVxv": 0.939,
+        "vix9dVix": 1.046,
+        "vixeqVix": 2.21,
+        "dspx": 40.65,
+        "skew": 137.02,
+        "pcEquity": 0.62,
+        "pcTotal": 0.99,
+        "pcIndex": 1.11,
+        "spxGex": -58.75,
+        "dealerGamma": -8.09,
+        "netDelta": -11.83,
+        "gammaFlip": 7389.0
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-08",
       "stage": 2,
@@ -59,7 +114,7 @@
         "gammaFlip": null
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.01,
         "spxRet5d": null
       }
     },
@@ -258,7 +313,7 @@
       },
       "verification": {
         "spxRet1d": 0.06,
-        "spxRet5d": null
+        "spxRet5d": -1.93
       }
     },
     {

@@ -1,59 +1,65 @@
 {
   "schemaVersion": "1.1.0",
-  "asOfDate": "2026-12-08",
-  "fetchedAtUtc": "2026-12-09T07:28:24Z",
-  "spxSpot": 7257.08,
-  "stressScore": 31,
+  "asOfDate": "2026-12-09",
+  "fetchedAtUtc": "2026-12-10T11:02:38Z",
+  "spxSpot": 7258.07,
+  "stressScore": 41,
   "stressPartial": false,
   "regime": {
-    "stage": 2,
-    "title": "阶段二：拥挤见顶与先遣撤退期",
-    "color": "amber",
+    "stage": 3,
+    "title": "阶段三：负反馈翻转与 Vanna 踩踏加速期",
+    "color": "red",
     "macroDefense": false
   },
   "dailyBrief": {
-    "date": "2026-12-08",
-    "stage": 2,
-    "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
-    "color": "amber",
+    "date": "2026-12-09",
+    "stage": 3,
+    "stageTitle": "阶段三：负反馈翻转与 Vanna 踩踏加速期",
+    "color": "red",
     "macroDefense": false,
-    "stageChanged": false,
+    "stageChanged": true,
     "prevStage": 2,
-    "streakDays": 8,
-    "stressScore": 31,
-    "stressDelta": -1,
+    "streakDays": 1,
+    "stressScore": 41,
+    "stressDelta": 10,
     "stressPartial": false,
     "hasDealerData": true,
-    "headline": "连续第 8 个交易日处于「阶段二：拥挤见顶与先遣撤退期」，综合压力 31/100（较前日 -1）。",
+    "headline": "阶段拐点：由阶段二升级至「阶段三：负反馈翻转与 Vanna 踩踏加速期」，综合压力 41/100（较前日 +10）。",
     "drivers": [
-      "波动率与期限：VIX 21.83、VVIX 100.8，VIX/VIX3M=0.96（正常升水）。",
-      "离散与期权流量：VIXEQ/VIX=2.14（DSPX 41.4）；CBOE 个股/全市场/指数 P/C 为 0.61 / 0.92 / 1.11。",
-      "做市商敞口（期权链自算）：SPX GEX +0.0$B、Dealer Gamma +0.01$B、Net Delta 流 -13.7$B，处于正 Gamma 阻尼区。"
+      "波动率与期限：VIX 20.73、VVIX 99.3，VIX/VIX3M=0.94（正常升水）。",
+      "离散与期权流量：VIXEQ/VIX=2.21（DSPX 40.6）；CBOE 个股/全市场/指数 P/C 为 0.62 / 0.99 / 1.11。",
+      "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7389.0) 131 点，SPX GEX -58.8$B、Dealer Gamma -8.09$B、Net Delta 流 -11.8$B，处于负 Gamma 加速区。",
+      "新增触发红线：Dealer Gamma深度负值、SPX GEX深度负值。"
     ],
-    "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+    "watchNext": "双向拐点：向上升级风险盯「指数 P/C 站稳 1.25 / 个股 P/C 破 0.80 / Dealer Gamma 击穿 -8.6B」；向下止跌修复盯「VVIX 跌回 110 下方 + VIX/VIX3M 回到 1.00 以下」。",
     "redLines": [
-      "VIX9D/VIX超短端倒挂"
+      "VIX9D/VIX超短端倒挂",
+      "SPX GEX深度负值",
+      "Dealer Gamma深度负值"
     ],
-    "newlyTriggered": [],
+    "newlyTriggered": [
+      "Dealer Gamma深度负值",
+      "SPX GEX深度负值"
+    ],
     "clearedRedLines": [],
     "metrics": {
-      "spx": 7257.08,
-      "spxChgPct": 0.48,
-      "nvda": 129.86,
-      "vix": 21.83,
-      "vvix": 100.78,
-      "vixVxv": 0.957,
-      "vix9dVix": 1.071,
-      "vixeqVix": 2.14,
-      "dspx": 41.37,
-      "skew": 145.27,
-      "pcEquity": 0.61,
-      "pcTotal": 0.92,
+      "spx": 7258.07,
+      "spxChgPct": 0.01,
+      "nvda": 132.82,
+      "vix": 20.73,
+      "vvix": 99.33,
+      "vixVxv": 0.939,
+      "vix9dVix": 1.046,
+      "vixeqVix": 2.21,
+      "dspx": 40.65,
+      "skew": 137.02,
+      "pcEquity": 0.62,
+      "pcTotal": 0.99,
       "pcIndex": 1.11,
-      "spxGex": 0.04,
-      "dealerGamma": 0.01,
-      "netDelta": -13.72,
-      "gammaFlip": null
+      "spxGex": -58.75,
+      "dealerGamma": -8.09,
+      "netDelta": -11.83,
+      "gammaFlip": 7389.0
     },
     "verification": {
       "spxRet1d": null,
@@ -61,375 +67,375 @@
     }
   },
   "values": {
-    "vixeqVix": 2.14,
-    "dspx": 41.37,
-    "nvda": 129.86,
-    "vix": 21.83,
-    "vvix": 100.78,
-    "vixVxv": 0.957,
-    "vix9dVix": 1.071,
-    "skew": 145.27,
-    "pcEquity": 0.61,
-    "pcTotal": 0.92,
+    "vixeqVix": 2.21,
+    "dspx": 40.65,
+    "nvda": 132.82,
+    "vix": 20.73,
+    "vvix": 99.33,
+    "vixVxv": 0.939,
+    "vix9dVix": 1.046,
+    "skew": 137.02,
+    "pcEquity": 0.62,
+    "pcTotal": 0.99,
     "pcIndex": 1.11,
-    "spxGex": 0.04,
-    "dealerGamma": 0.01,
-    "netDelta": -13.72
+    "spxGex": -58.75,
+    "dealerGamma": -8.09,
+    "netDelta": -11.83
   },
   "aux": {
-    "vixeq": 46.69,
-    "vix9d": 23.37,
-    "vix3m": 22.82,
-    "spx": 7257.08,
-    "gammaFlip": null,
-    "callWall": 7675,
-    "putWall": 6750,
-    "callGex": 0.08,
-    "putGex": -0.04,
-    "gexPer1PtM": 0.6,
-    "validContracts": 16090,
-    "totalContracts": 20570
+    "vixeq": 45.71,
+    "vix9d": 21.69,
+    "vix3m": 22.08,
+    "spx": 7258.07,
+    "gammaFlip": 7389.0,
+    "callWall": 7400,
+    "putWall": 7000,
+    "callGex": 130.91,
+    "putGex": -189.66,
+    "gexPer1PtM": -809.4,
+    "validContracts": 15978,
+    "totalContracts": 20094
   },
   "strikeProfile": [
     {
       "strike": 6750,
       "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "putGex": -0.05,
+      "netGex": -0.05
     },
     {
       "strike": 6775,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.03,
+      "putGex": -0.77,
+      "netGex": -0.74
     },
     {
       "strike": 6800,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.26,
+      "putGex": -2.36,
+      "netGex": -2.1
     },
     {
       "strike": 6825,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.04,
+      "putGex": -0.42,
+      "netGex": -0.38
     },
     {
       "strike": 6850,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.22,
+      "putGex": -1.2,
+      "netGex": -0.98
     },
     {
       "strike": 6875,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.18,
+      "putGex": -0.78,
+      "netGex": -0.6
     },
     {
       "strike": 6900,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.42,
+      "putGex": -2.91,
+      "netGex": -2.49
     },
     {
       "strike": 6925,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.25,
+      "putGex": -1.19,
+      "netGex": -0.94
     },
     {
       "strike": 6950,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.39,
+      "putGex": -1.98,
+      "netGex": -1.59
     },
     {
       "strike": 6975,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": 0.0
+      "callGex": 0.16,
+      "putGex": -1.27,
+      "netGex": -1.1
     },
     {
       "strike": 7000,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 16.79,
+      "putGex": -37.43,
+      "netGex": -20.64
     },
     {
       "strike": 7025,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.18,
+      "putGex": -1.07,
+      "netGex": -0.89
     },
     {
       "strike": 7050,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.26,
+      "putGex": -2.46,
+      "netGex": -2.2
     },
     {
       "strike": 7075,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.21,
+      "putGex": -1.98,
+      "netGex": -1.76
     },
     {
       "strike": 7100,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 2.14,
+      "putGex": -4.09,
+      "netGex": -1.95
     },
     {
       "strike": 7125,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.21,
+      "putGex": -1.87,
+      "netGex": -0.66
     },
     {
       "strike": 7150,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.74,
+      "putGex": -3.41,
+      "netGex": -1.66
     },
     {
       "strike": 7175,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.56,
+      "putGex": -3.42,
+      "netGex": -1.86
     },
     {
       "strike": 7200,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 2.49,
+      "putGex": -5.73,
+      "netGex": -3.24
     },
     {
       "strike": 7225,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 3.28,
+      "putGex": -2.83,
+      "netGex": 0.45
     },
     {
       "strike": 7250,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 6.34,
+      "putGex": -7.66,
+      "netGex": -1.31
     },
     {
       "strike": 7275,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 3.43,
+      "putGex": -3.08,
+      "netGex": 0.36
     },
     {
       "strike": 7300,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 5.51,
+      "putGex": -8.16,
+      "netGex": -2.65
     },
     {
       "strike": 7325,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 4.48,
+      "putGex": -4.28,
+      "netGex": 0.2
     },
     {
       "strike": 7350,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 6.57,
+      "putGex": -4.78,
+      "netGex": 1.79
     },
     {
       "strike": 7375,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 4.07,
+      "putGex": -1.61,
+      "netGex": 2.46
     },
     {
       "strike": 7400,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 10.71,
+      "putGex": -9.09,
+      "netGex": 1.62
     },
     {
       "strike": 7425,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.86,
+      "putGex": -2.07,
+      "netGex": -0.21
     },
     {
       "strike": 7450,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 2.54,
+      "putGex": -3.69,
+      "netGex": -1.14
     },
     {
       "strike": 7475,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.37,
+      "putGex": -0.94,
+      "netGex": 0.43
     },
     {
       "strike": 7500,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 4.88,
+      "putGex": -4.7,
+      "netGex": 0.18
     },
     {
       "strike": 7525,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.2,
+      "putGex": -1.55,
+      "netGex": -0.35
     },
     {
       "strike": 7550,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 1.75,
+      "putGex": -2.12,
+      "netGex": -0.37
     },
     {
       "strike": 7575,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.85,
+      "putGex": -0.71,
+      "netGex": 0.13
     },
     {
       "strike": 7600,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 3.25,
+      "putGex": -5.19,
+      "netGex": -1.94
     },
     {
       "strike": 7625,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.07,
+      "putGex": -0.91,
+      "netGex": 0.15
     },
     {
       "strike": 7650,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 1.82,
+      "putGex": -2.33,
+      "netGex": -0.51
     },
     {
       "strike": 7675,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.76,
+      "putGex": -1.33,
+      "netGex": -0.57
     },
     {
       "strike": 7700,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 2.61,
+      "putGex": -5.64,
+      "netGex": -3.03
     },
     {
       "strike": 7725,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.7,
+      "putGex": -1.36,
+      "netGex": -0.66
     },
     {
       "strike": 7750,
-      "callGex": 0.0,
-      "putGex": -0.0,
-      "netGex": -0.0
+      "callGex": 0.91,
+      "putGex": -2.68,
+      "netGex": -1.76
     },
     {
       "strike": 7775,
-      "callGex": 0.0,
-      "putGex": 0.0,
-      "netGex": 0.0
+      "callGex": 0.02,
+      "putGex": -0.03,
+      "netGex": -0.01
     }
   ],
   "provenance": {
     "vixeqVix": {
-      "value": 2.14,
+      "value": 2.21,
       "unit": "x",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "派生：CBOE VIXEQ ÷ OpenBB ^VIX",
       "kind": "derived",
       "status": "ok",
-      "note": "VIXEQ=46.69 / VIX=21.83"
+      "note": "VIXEQ=45.71 / VIX=20.73"
     },
     "dspx": {
-      "value": 41.37,
+      "value": 40.65,
       "unit": "点",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "CBOE Official CSV (DSPX)",
       "kind": "official",
       "status": "ok",
       "note": "Cboe S&P 500 30日离散度指数"
     },
     "nvda": {
-      "value": 129.86,
+      "value": 132.82,
       "unit": "USD",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB (NVDA via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "权重科技龙头风向标收盘价"
     },
     "vix": {
-      "value": 21.83,
+      "value": 20.73,
       "unit": "点",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB (^VIX via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "30天基准恐慌指数收盘值"
     },
     "vvix": {
-      "value": 100.78,
+      "value": 99.33,
       "unit": "点",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB (^VVIX via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "VIX 期权隐含波动率（波动率的波动率）"
     },
     "vixVxv": {
-      "value": 0.957,
+      "value": 0.939,
       "unit": "x",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "派生：OpenBB ^VIX ÷ ^VIX3M (VXV)",
       "kind": "derived",
       "status": "ok",
-      "note": "VIX=21.83 / VIX3M=22.82"
+      "note": "VIX=20.73 / VIX3M=22.08"
     },
     "vix9dVix": {
-      "value": 1.071,
+      "value": 1.046,
       "unit": "x",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "派生：OpenBB ^VIX9D ÷ ^VIX",
       "kind": "derived",
       "status": "ok",
-      "note": "VIX9D=23.37 / VIX=21.83"
+      "note": "VIX9D=21.69 / VIX=20.73"
     },
     "skew": {
-      "value": 145.27,
+      "value": 137.02,
       "unit": "点",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB (^SKEW via yfinance)",
       "kind": "official",
       "status": "ok",
       "note": "CBOE 标普尾部风险偏度指数"
     },
     "pcEquity": {
-      "value": 0.61,
+      "value": 0.62,
       "unit": "比值",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
       "note": "官方个股 Put/Call 成交量比"
     },
     "pcTotal": {
-      "value": 0.92,
+      "value": 0.99,
       "unit": "比值",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
@@ -438,34 +444,34 @@
     "pcIndex": {
       "value": 1.11,
       "unit": "比值",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "CBOE Daily Market Statistics JSON",
       "kind": "official",
       "status": "ok",
       "note": "官方指数 Put/Call 成交量比"
     },
     "spxGex": {
-      "value": 0.04,
+      "value": -58.75,
       "unit": "$B / 1%变动",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB ^SPX 期权链 → Black-Scholes 自算",
       "kind": "model_estimate",
       "status": "ok",
       "note": "标准做市商假设（Call +OI / Put -OI），非付费订单流口径"
     },
     "dealerGamma": {
-      "value": 0.01,
+      "value": -8.09,
       "unit": "$B / 10点变动",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB ^SPX 期权链 → Black-Scholes 自算",
       "kind": "model_estimate",
       "status": "ok",
       "note": "每 10 点 SPX 变动的做市商 Gamma 美元敞口估算"
     },
     "netDelta": {
-      "value": -13.72,
+      "value": -11.83,
       "unit": "$B 名义流",
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "OpenBB ^SPX 期权链 → 当日成交量加权 Delta 流",
       "kind": "model_estimate",
       "status": "ok",

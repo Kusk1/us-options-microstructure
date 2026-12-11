@@ -1,19 +1,82 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-10T11:02:38Z",
-  "latestDate": "2026-12-09",
+  "updatedAtUtc": "2026-12-11T11:55:35Z",
+  "latestDate": "2026-12-10",
   "stats": {
-    "totalDays": 101,
+    "totalDays": 102,
     "stageCounts": {
       "1": 62,
       "2": 32,
-      "3": 7,
+      "3": 8,
       "4": 0
     },
     "transitionCount": 16,
-    "fullChainDays": 10
+    "fullChainDays": 11
   },
   "entries": [
+    {
+      "date": "2026-12-10",
+      "stage": 3,
+      "stageTitle": "阶段三升级：Vanna 踩踏与宏观全面防御",
+      "color": "red",
+      "macroDefense": true,
+      "stageChanged": false,
+      "prevStage": 3,
+      "streakDays": 2,
+      "stressScore": 58,
+      "stressDelta": 17,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "连续第 2 个交易日处于「阶段三升级：Vanna 踩踏与宏观全面防御」，综合压力 58/100（较前日 +17）。",
+      "drivers": [
+        "波动率与期限：VIX 26.23、VVIX 115.5，VIX/VIX3M=1.01（近远端倒挂）。",
+        "离散与期权流量：VIXEQ/VIX=1.77（DSPX 38.4）；CBOE 个股/全市场/指数 P/C 为 0.63 / 0.83 / 0.95。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7243.6) 197 点，SPX GEX -82.5$B、Dealer Gamma -11.70$B、Net Delta 流 -11.9$B，处于负 Gamma 加速区。",
+        "新增触发红线：Dealer Gamma击穿-8.6B底线、VIX/VIX3M期限倒挂、VIXEQ/VIX跌破1.85(离散崩塌)、VVIX破115(流动性挤兑)。",
+        "较前日解除红线：Dealer Gamma深度负值。"
+      ],
+      "watchNext": "高危防踩踏：已触及宏观全面防御/底线区，切勿盲目接飞刀；止跌确认重点盯 VVIX 回落至 110 下方 + 期限倒挂解除（VIX/VIX3M < 1.00）+ Net Delta 回正。",
+      "redLines": [
+        "VVIX破115(流动性挤兑)",
+        "VIX/VIX3M期限倒挂",
+        "VIX9D/VIX超短端倒挂",
+        "VIXEQ/VIX跌破1.85(离散崩塌)",
+        "SPX GEX深度负值",
+        "Dealer Gamma击穿-8.6B底线"
+      ],
+      "newlyTriggered": [
+        "Dealer Gamma击穿-8.6B底线",
+        "VIX/VIX3M期限倒挂",
+        "VIXEQ/VIX跌破1.85(离散崩塌)",
+        "VVIX破115(流动性挤兑)"
+      ],
+      "clearedRedLines": [
+        "Dealer Gamma深度负值"
+      ],
+      "metrics": {
+        "spx": 7046.57,
+        "spxChgPct": -2.91,
+        "nvda": 125.57,
+        "vix": 26.23,
+        "vvix": 115.52,
+        "vixVxv": 1.015,
+        "vix9dVix": 1.08,
+        "vixeqVix": 1.77,
+        "dspx": 38.35,
+        "skew": 140.11,
+        "pcEquity": 0.63,
+        "pcTotal": 0.83,
+        "pcIndex": 0.95,
+        "spxGex": -82.47,
+        "dealerGamma": -11.7,
+        "netDelta": -11.88,
+        "gammaFlip": 7243.6
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-09",
       "stage": 3,
@@ -65,7 +128,7 @@
         "gammaFlip": 7389.0
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": -2.91,
         "spxRet5d": null
       }
     },
@@ -263,7 +326,7 @@
       },
       "verification": {
         "spxRet1d": -1.47,
-        "spxRet5d": null
+        "spxRet5d": -4.85
       }
     },
     {

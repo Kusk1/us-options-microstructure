@@ -1,19 +1,75 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-11T11:55:35Z",
-  "latestDate": "2026-12-10",
+  "updatedAtUtc": "2026-12-12T12:07:30Z",
+  "latestDate": "2026-12-11",
   "stats": {
-    "totalDays": 102,
+    "totalDays": 103,
     "stageCounts": {
       "1": 62,
       "2": 32,
       "3": 8,
-      "4": 0
+      "4": 1
     },
-    "transitionCount": 16,
+    "transitionCount": 17,
     "fullChainDays": 11
   },
   "entries": [
+    {
+      "date": "2026-12-11",
+      "stage": 4,
+      "stageTitle": "阶段四：极端出清与反向 Vanna 修复期",
+      "color": "blue",
+      "macroDefense": false,
+      "stageChanged": true,
+      "prevStage": 3,
+      "streakDays": 1,
+      "stressScore": 39,
+      "stressDelta": -19,
+      "stressPartial": true,
+      "hasDealerData": false,
+      "headline": "阶段拐点：由阶段三升级至「阶段四：极端出清与反向 Vanna 修复期」，综合压力 39/100（较前日 -19）。",
+      "drivers": [
+        "波动率与期限：VIX 23.25、VVIX 106.2，VIX/VIX3M=0.96（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=1.92（DSPX 37.8）；CBOE 个股/全市场/指数 P/C 为 0.58 / 0.91 / 1.11。",
+        "口径说明：该日为免费历史回填日，不含 SPX 期权链做市商分项，压力分按 70 分非做市商维度归一化。",
+        "较前日解除红线：Dealer Gamma击穿-8.6B底线、SPX GEX深度负值、VIX/VIX3M期限倒挂、VIXEQ/VIX跌破1.85(离散崩塌)、VVIX破115(流动性挤兑)。"
+      ],
+      "watchNext": "修复观察：盯 VIX 能否稳步回落至 20 以下、SPX GEX 能否重返零轴上方切回正 Gamma 阻尼区。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂"
+      ],
+      "newlyTriggered": [],
+      "clearedRedLines": [
+        "Dealer Gamma击穿-8.6B底线",
+        "SPX GEX深度负值",
+        "VIX/VIX3M期限倒挂",
+        "VIXEQ/VIX跌破1.85(离散崩塌)",
+        "VVIX破115(流动性挤兑)"
+      ],
+      "metrics": {
+        "spx": 7066.17,
+        "spxChgPct": 0.28,
+        "nvda": 127.53,
+        "vix": 23.25,
+        "vvix": 106.25,
+        "vixVxv": 0.96,
+        "vix9dVix": 1.002,
+        "vixeqVix": 1.92,
+        "dspx": 37.82,
+        "skew": 140.92,
+        "pcEquity": 0.58,
+        "pcTotal": 0.91,
+        "pcIndex": 1.11,
+        "spxGex": null,
+        "dealerGamma": null,
+        "netDelta": null,
+        "gammaFlip": null
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-10",
       "stage": 3,
@@ -73,7 +129,7 @@
         "gammaFlip": 7243.6
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.28,
         "spxRet5d": null
       }
     },
@@ -279,7 +335,7 @@
       },
       "verification": {
         "spxRet1d": -1.02,
-        "spxRet5d": null
+        "spxRet5d": -3.16
       }
     },
     {

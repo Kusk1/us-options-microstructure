@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-12T12:07:30Z",
-  "latestDate": "2026-12-11",
-  "count": 103,
+  "updatedAtUtc": "2026-12-15T16:24:18Z",
+  "latestDate": "2026-12-15",
+  "count": 105,
   "records": [
     {
       "date": "2026-07-20",
@@ -2578,6 +2578,56 @@
       "stressScore": 39,
       "stressPartial": true,
       "stage": 4
+    },
+    {
+      "date": "2026-12-14",
+      "vixeqVix": 1.84,
+      "vixeq": 45.4,
+      "dspx": 38.08,
+      "nvda": 123.62,
+      "spx": 6984.58,
+      "vix": 24.61,
+      "vvix": 105.09,
+      "vix9d": 25.27,
+      "vix3m": 25.06,
+      "vixVxv": 0.982,
+      "vix9dVix": 1.027,
+      "skew": 143.61,
+      "pcEquity": 0.67,
+      "pcTotal": 1.01,
+      "pcIndex": 1.15,
+      "spxGex": null,
+      "dealerGamma": null,
+      "netDelta": null,
+      "gammaFlip": null,
+      "stressScore": 48,
+      "stressPartial": true,
+      "stage": 4
+    },
+    {
+      "date": "2026-12-15",
+      "vixeqVix": 1.83,
+      "vixeq": 45.4,
+      "dspx": 38.08,
+      "nvda": 121.66,
+      "spx": 6975.04,
+      "vix": 24.78,
+      "vvix": 103.84,
+      "vix9d": 24.91,
+      "vix3m": 25.37,
+      "vixVxv": 0.977,
+      "vix9dVix": 1.005,
+      "skew": 143.61,
+      "pcEquity": null,
+      "pcTotal": null,
+      "pcIndex": null,
+      "spxGex": -117.4,
+      "dealerGamma": -16.85,
+      "netDelta": -146.62,
+      "gammaFlip": 7282.1,
+      "stressScore": 66,
+      "stressPartial": true,
+      "stage": 3
     }
   ]
 }

@@ -1,19 +1,130 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-12T12:07:30Z",
-  "latestDate": "2026-12-11",
+  "updatedAtUtc": "2026-12-15T16:24:18Z",
+  "latestDate": "2026-12-15",
   "stats": {
-    "totalDays": 103,
+    "totalDays": 105,
     "stageCounts": {
       "1": 62,
       "2": 32,
-      "3": 8,
-      "4": 1
+      "3": 9,
+      "4": 2
     },
-    "transitionCount": 17,
-    "fullChainDays": 11
+    "transitionCount": 18,
+    "fullChainDays": 12
   },
   "entries": [
+    {
+      "date": "2026-12-15",
+      "stage": 3,
+      "stageTitle": "阶段三升级：Vanna 踩踏与宏观全面防御",
+      "color": "red",
+      "macroDefense": true,
+      "stageChanged": true,
+      "prevStage": 4,
+      "streakDays": 1,
+      "stressScore": 66,
+      "stressDelta": 18,
+      "stressPartial": true,
+      "hasDealerData": true,
+      "headline": "阶段拐点：由阶段四回落/切换至「阶段三升级：Vanna 踩踏与宏观全面防御」，综合压力 66/100（较前日 +18）。",
+      "drivers": [
+        "波动率与期限：VIX 24.78、VVIX 103.8，VIX/VIX3M=0.98（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=1.83（DSPX 38.1）；当日 CBOE Put/Call 统计缺失。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7282.1) 307 点，SPX GEX -117.4$B、Dealer Gamma -16.85$B、Net Delta 流 -146.6$B，处于负 Gamma 加速区。",
+        "新增触发红线：Dealer Gamma击穿-8.6B底线、Net Delta持续卖出对冲、SPX GEX深度负值。"
+      ],
+      "watchNext": "高危防踩踏：已触及宏观全面防御/底线区，切勿盲目接飞刀；止跌确认重点盯 VVIX 回落至 110 下方 + 期限倒挂解除（VIX/VIX3M < 1.00）+ Net Delta 回正。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂",
+        "VIXEQ/VIX跌破1.85(离散崩塌)",
+        "SPX GEX深度负值",
+        "Dealer Gamma击穿-8.6B底线",
+        "Net Delta持续卖出对冲"
+      ],
+      "newlyTriggered": [
+        "Dealer Gamma击穿-8.6B底线",
+        "Net Delta持续卖出对冲",
+        "SPX GEX深度负值"
+      ],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 6975.04,
+        "spxChgPct": -0.14,
+        "nvda": 121.66,
+        "vix": 24.78,
+        "vvix": 103.84,
+        "vixVxv": 0.977,
+        "vix9dVix": 1.005,
+        "vixeqVix": 1.83,
+        "dspx": 38.08,
+        "skew": 143.61,
+        "pcEquity": null,
+        "pcTotal": null,
+        "pcIndex": null,
+        "spxGex": -117.4,
+        "dealerGamma": -16.85,
+        "netDelta": -146.62,
+        "gammaFlip": 7282.1
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "stage": 4,
+      "stageTitle": "阶段四：极端出清与反向 Vanna 修复期",
+      "color": "blue",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 4,
+      "streakDays": 2,
+      "stressScore": 48,
+      "stressDelta": 9,
+      "stressPartial": true,
+      "hasDealerData": false,
+      "headline": "连续第 2 个交易日处于「阶段四：极端出清与反向 Vanna 修复期」，综合压力 48/100（较前日 +9）。",
+      "drivers": [
+        "波动率与期限：VIX 24.61、VVIX 105.1，VIX/VIX3M=0.98（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=1.84（DSPX 38.1）；CBOE 个股/全市场/指数 P/C 为 0.67 / 1.01 / 1.15。",
+        "口径说明：该日为免费历史回填日，不含 SPX 期权链做市商分项，压力分按 70 分非做市商维度归一化。",
+        "新增触发红线：VIXEQ/VIX跌破1.85(离散崩塌)。"
+      ],
+      "watchNext": "修复观察：盯 VIX 能否稳步回落至 20 以下、SPX GEX 能否重返零轴上方切回正 Gamma 阻尼区。",
+      "redLines": [
+        "VIX9D/VIX超短端倒挂",
+        "VIXEQ/VIX跌破1.85(离散崩塌)"
+      ],
+      "newlyTriggered": [
+        "VIXEQ/VIX跌破1.85(离散崩塌)"
+      ],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 6984.58,
+        "spxChgPct": -1.15,
+        "nvda": 123.62,
+        "vix": 24.61,
+        "vvix": 105.09,
+        "vixVxv": 0.982,
+        "vix9dVix": 1.027,
+        "vixeqVix": 1.84,
+        "dspx": 38.08,
+        "skew": 143.61,
+        "pcEquity": 0.67,
+        "pcTotal": 1.01,
+        "pcIndex": 1.15,
+        "spxGex": null,
+        "dealerGamma": null,
+        "netDelta": null,
+        "gammaFlip": null
+      },
+      "verification": {
+        "spxRet1d": -0.14,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-11",
       "stage": 4,
@@ -66,7 +177,7 @@
         "gammaFlip": null
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": -1.15,
         "spxRet5d": null
       }
     },
@@ -234,7 +345,7 @@
       },
       "verification": {
         "spxRet1d": 0.01,
-        "spxRet5d": null
+        "spxRet5d": -3.89
       }
     },
     {
@@ -283,7 +394,7 @@
       },
       "verification": {
         "spxRet1d": 0.48,
-        "spxRet5d": null
+        "spxRet5d": -3.29
       }
     },
     {

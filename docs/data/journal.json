@@ -1,47 +1,46 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-17T03:00:05Z",
+  "updatedAtUtc": "2026-12-18T01:55:57Z",
   "latestDate": "2026-12-16",
   "stats": {
     "totalDays": 106,
     "stageCounts": {
       "1": 62,
       "2": 32,
-      "3": 10,
-      "4": 2
+      "3": 9,
+      "4": 3
     },
-    "transitionCount": 18,
+    "transitionCount": 19,
     "fullChainDays": 13
   },
   "entries": [
     {
       "date": "2026-12-16",
-      "stage": 3,
-      "stageTitle": "阶段三升级：Vanna 踩踏与宏观全面防御",
-      "color": "red",
-      "macroDefense": true,
-      "stageChanged": false,
+      "stage": 4,
+      "stageTitle": "阶段四：极端出清与反向 Vanna 修复期",
+      "color": "blue",
+      "macroDefense": false,
+      "stageChanged": true,
       "prevStage": 3,
-      "streakDays": 2,
-      "stressScore": 54,
-      "stressDelta": -11,
+      "streakDays": 1,
+      "stressScore": 38,
+      "stressDelta": -27,
       "stressPartial": false,
       "hasDealerData": true,
-      "headline": "连续第 2 个交易日处于「阶段三升级：Vanna 踩踏与宏观全面防御」，综合压力 54/100（较前日 -11）。",
+      "headline": "阶段拐点：由阶段三升级至「阶段四：极端出清与反向 Vanna 修复期」，综合压力 38/100（较前日 -27）。",
       "drivers": [
         "波动率与期限：VIX 23.77、VVIX 99.9，VIX/VIX3M=0.97（正常升水）。",
         "离散与期权流量：VIXEQ/VIX=1.93（DSPX 39.1）；CBOE 个股/全市场/指数 P/C 为 0.69 / 1.04 / 1.17。",
-        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7110.9) 137 点，SPX GEX -227.5$B、Dealer Gamma -32.62$B、Net Delta 流 -3.4$B，处于负 Gamma 加速区。",
-        "较前日解除红线：Net Delta持续卖出对冲、VIX9D/VIX超短端倒挂、VIXEQ/VIX跌破1.85(离散崩塌)。"
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7228.1) 254 点，SPX GEX -24.6$B、Dealer Gamma -3.42$B、Net Delta 流 +16.5$B，处于负 Gamma 加速区。",
+        "较前日解除红线：Dealer Gamma击穿-8.6B底线、Net Delta持续卖出对冲、SPX GEX深度负值、VIX9D/VIX超短端倒挂、VIXEQ/VIX跌破1.85(离散崩塌)。"
       ],
-      "watchNext": "高危防踩踏：已触及宏观全面防御/底线区，切勿盲目接飞刀；止跌确认重点盯 VVIX 回落至 110 下方 + 期限倒挂解除（VIX/VIX3M < 1.00）+ Net Delta 回正。",
-      "redLines": [
-        "SPX GEX深度负值",
-        "Dealer Gamma击穿-8.6B底线"
-      ],
+      "watchNext": "修复观察：盯 VIX 能否稳步回落至 20 以下、SPX GEX 能否重返零轴上方切回正 Gamma 阻尼区。",
+      "redLines": [],
       "newlyTriggered": [],
       "clearedRedLines": [
+        "Dealer Gamma击穿-8.6B底线",
         "Net Delta持续卖出对冲",
+        "SPX GEX深度负值",
         "VIX9D/VIX超短端倒挂",
         "VIXEQ/VIX跌破1.85(离散崩塌)"
       ],
@@ -59,10 +58,10 @@
         "pcEquity": 0.69,
         "pcTotal": 1.04,
         "pcIndex": 1.17,
-        "spxGex": -227.5,
-        "dealerGamma": -32.62,
-        "netDelta": -3.37,
-        "gammaFlip": 7110.9
+        "spxGex": -24.63,
+        "dealerGamma": -3.42,
+        "netDelta": 16.47,
+        "gammaFlip": 7228.1
       },
       "verification": {
         "spxRet1d": null,

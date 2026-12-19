@@ -1,19 +1,66 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-18T01:55:57Z",
-  "latestDate": "2026-12-16",
+  "updatedAtUtc": "2026-12-19T01:53:57Z",
+  "latestDate": "2026-12-17",
   "stats": {
-    "totalDays": 106,
+    "totalDays": 107,
     "stageCounts": {
       "1": 62,
-      "2": 32,
+      "2": 33,
       "3": 9,
       "4": 3
     },
-    "transitionCount": 19,
-    "fullChainDays": 13
+    "transitionCount": 20,
+    "fullChainDays": 14
   },
   "entries": [
+    {
+      "date": "2026-12-17",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": true,
+      "prevStage": 4,
+      "streakDays": 1,
+      "stressScore": 20,
+      "stressDelta": -18,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "阶段拐点：由阶段四回落/切换至「阶段二：拥挤见顶与先遣撤退期」，综合压力 20/100（较前日 -18）。",
+      "drivers": [
+        "波动率与期限：VIX 20.38、VVIX 93.0，VIX/VIX3M=0.93（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.10（DSPX 37.8）；CBOE 个股/全市场/指数 P/C 为 0.58 / 0.73 / 0.81。",
+        "做市商敞口（期权链自算）：SPX 现价低于 Gamma Flip(7294.6) 98 点，SPX GEX +0.6$B、Dealer Gamma +0.08$B、Net Delta 流 -1.1$B，处于正 Gamma 阻尼区。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7196.6,
+        "spxChgPct": 3.19,
+        "nvda": 137.77,
+        "vix": 20.38,
+        "vvix": 92.99,
+        "vixVxv": 0.926,
+        "vix9dVix": 0.956,
+        "vixeqVix": 2.1,
+        "dspx": 37.77,
+        "skew": 141.01,
+        "pcEquity": 0.58,
+        "pcTotal": 0.73,
+        "pcIndex": 0.81,
+        "spxGex": 0.62,
+        "dealerGamma": 0.08,
+        "netDelta": -1.07,
+        "gammaFlip": 7294.6
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-16",
       "stage": 4,
@@ -64,7 +111,7 @@
         "gammaFlip": 7228.1
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 3.19,
         "spxRet5d": null
       }
     },
@@ -295,7 +342,7 @@
       },
       "verification": {
         "spxRet1d": 0.28,
-        "spxRet5d": null
+        "spxRet5d": 2.13
       }
     },
     {

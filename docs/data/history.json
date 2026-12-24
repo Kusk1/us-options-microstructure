@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-23T03:04:34Z",
-  "latestDate": "2026-12-22",
-  "count": 110,
+  "updatedAtUtc": "2026-12-24T03:00:14Z",
+  "latestDate": "2026-12-23",
+  "count": 111,
   "records": [
     {
       "date": "2026-07-20",
@@ -2734,7 +2734,7 @@
       "vixeqVix": 2.27,
       "vixeq": 39.46,
       "dspx": 35.43,
-      "nvda": 141.44,
+      "nvda": 134.93,
       "spx": 7318.07,
       "vix": 17.35,
       "vvix": 87.35,
@@ -2753,6 +2753,31 @@
       "stressScore": 9,
       "stressPartial": false,
       "stage": 2
+    },
+    {
+      "date": "2026-12-23",
+      "vixeqVix": 2.41,
+      "vixeq": 37.77,
+      "dspx": 34.31,
+      "nvda": 140.81,
+      "spx": 7378.44,
+      "vix": 15.68,
+      "vvix": 81.53,
+      "vix9d": 12.75,
+      "vix3m": 19.16,
+      "vixVxv": 0.818,
+      "vix9dVix": 0.813,
+      "skew": 154.8,
+      "pcEquity": 0.53,
+      "pcTotal": 0.72,
+      "pcIndex": 0.74,
+      "spxGex": 25.02,
+      "dealerGamma": 3.39,
+      "netDelta": 61.78,
+      "gammaFlip": 7316.8,
+      "stressScore": 3,
+      "stressPartial": false,
+      "stage": 1
     }
   ]
 }

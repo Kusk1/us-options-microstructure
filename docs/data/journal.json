@@ -1,19 +1,66 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-23T03:04:34Z",
-  "latestDate": "2026-12-22",
+  "updatedAtUtc": "2026-12-24T03:00:14Z",
+  "latestDate": "2026-12-23",
   "stats": {
-    "totalDays": 110,
+    "totalDays": 111,
     "stageCounts": {
-      "1": 63,
+      "1": 64,
       "2": 35,
       "3": 9,
       "4": 3
     },
-    "transitionCount": 22,
-    "fullChainDays": 16
+    "transitionCount": 23,
+    "fullChainDays": 17
   },
   "entries": [
+    {
+      "date": "2026-12-23",
+      "stage": 1,
+      "stageTitle": "阶段一：缩圈与离散稳态期",
+      "color": "green",
+      "macroDefense": false,
+      "stageChanged": true,
+      "prevStage": 2,
+      "streakDays": 1,
+      "stressScore": 3,
+      "stressDelta": -6,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "阶段拐点：由阶段二回落/切换至「阶段一：缩圈与离散稳态期」，综合压力 3/100（较前日 -6）。",
+      "drivers": [
+        "波动率与期限：VIX 15.68、VVIX 81.5，VIX/VIX3M=0.82（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.41（DSPX 34.3）；CBOE 个股/全市场/指数 P/C 为 0.53 / 0.72 / 0.74。",
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7316.8) 62 点，SPX GEX +25.0$B、Dealer Gamma +3.39$B、Net Delta 流 +61.8$B，处于正 Gamma 阻尼区。"
+      ],
+      "watchNext": "稳态观察：盯 SKEW 是否冲上 160 及个股 P/C 是否率先抬头突破 0.68（先遣预警信号）。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7378.44,
+        "spxChgPct": 0.82,
+        "nvda": 140.81,
+        "vix": 15.68,
+        "vvix": 81.53,
+        "vixVxv": 0.818,
+        "vix9dVix": 0.813,
+        "vixeqVix": 2.41,
+        "dspx": 34.31,
+        "skew": 154.8,
+        "pcEquity": 0.53,
+        "pcTotal": 0.72,
+        "pcIndex": 0.74,
+        "spxGex": 25.02,
+        "dealerGamma": 3.39,
+        "netDelta": 61.78,
+        "gammaFlip": 7316.8
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-22",
       "stage": 2,
@@ -40,7 +87,7 @@
       "metrics": {
         "spx": 7318.07,
         "spxChgPct": -0.42,
-        "nvda": 141.44,
+        "nvda": 134.93,
         "vix": 17.35,
         "vvix": 87.35,
         "vixVxv": 0.862,
@@ -57,7 +104,7 @@
         "gammaFlip": 7299.7
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.82,
         "spxRet5d": null
       }
     },
@@ -253,7 +300,7 @@
       },
       "verification": {
         "spxRet1d": 3.19,
-        "spxRet5d": null
+        "spxRet5d": 5.8
       }
     },
     {

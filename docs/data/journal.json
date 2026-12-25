@@ -1,19 +1,66 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-24T03:00:14Z",
-  "latestDate": "2026-12-23",
+  "updatedAtUtc": "2026-12-25T02:53:17Z",
+  "latestDate": "2026-12-24",
   "stats": {
-    "totalDays": 111,
+    "totalDays": 112,
     "stageCounts": {
-      "1": 64,
+      "1": 65,
       "2": 35,
       "3": 9,
       "4": 3
     },
     "transitionCount": 23,
-    "fullChainDays": 17
+    "fullChainDays": 18
   },
   "entries": [
+    {
+      "date": "2026-12-24",
+      "stage": 1,
+      "stageTitle": "阶段一：缩圈与离散稳态期",
+      "color": "green",
+      "macroDefense": false,
+      "stageChanged": false,
+      "prevStage": 1,
+      "streakDays": 2,
+      "stressScore": 1,
+      "stressDelta": -2,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "连续第 2 个交易日处于「阶段一：缩圈与离散稳态期」，综合压力 1/100（较前日 -2）。",
+      "drivers": [
+        "波动率与期限：VIX 14.82、VVIX 79.1，VIX/VIX3M=0.79（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.50（DSPX 34.0）；CBOE 个股/全市场/指数 P/C 为 0.44 / 0.61 / 0.74。",
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7334.9) 96 点，SPX GEX +39.7$B、Dealer Gamma +5.35$B、Net Delta 流 +68.2$B，处于正 Gamma 阻尼区。"
+      ],
+      "watchNext": "稳态观察：盯 SKEW 是否冲上 160 及个股 P/C 是否率先抬头突破 0.68（先遣预警信号）。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7430.93,
+        "spxChgPct": 0.71,
+        "nvda": 141.83,
+        "vix": 14.82,
+        "vvix": 79.12,
+        "vixVxv": 0.792,
+        "vix9dVix": 0.79,
+        "vixeqVix": 2.5,
+        "dspx": 33.99,
+        "skew": 152.37,
+        "pcEquity": 0.44,
+        "pcTotal": 0.61,
+        "pcIndex": 0.74,
+        "spxGex": 39.73,
+        "dealerGamma": 5.35,
+        "netDelta": 68.15,
+        "gammaFlip": 7334.9
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-23",
       "stage": 1,
@@ -57,7 +104,7 @@
         "gammaFlip": 7316.8
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": 0.71,
         "spxRet5d": null
       }
     },
@@ -246,7 +293,7 @@
       },
       "verification": {
         "spxRet1d": 1.46,
-        "spxRet5d": null
+        "spxRet5d": 3.26
       }
     },
     {

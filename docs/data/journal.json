@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-25T02:53:17Z",
+  "updatedAtUtc": "2026-12-26T02:45:10Z",
   "latestDate": "2026-12-24",
   "stats": {
     "totalDays": 112,
@@ -31,7 +31,7 @@
       "drivers": [
         "波动率与期限：VIX 14.82、VVIX 79.1，VIX/VIX3M=0.79（正常升水）。",
         "离散与期权流量：VIXEQ/VIX=2.50（DSPX 34.0）；CBOE 个股/全市场/指数 P/C 为 0.44 / 0.61 / 0.74。",
-        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7334.9) 96 点，SPX GEX +39.7$B、Dealer Gamma +5.35$B、Net Delta 流 +68.2$B，处于正 Gamma 阻尼区。"
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7351.0) 80 点，SPX GEX +39.5$B、Dealer Gamma +5.32$B、Net Delta 流 +67.6$B，处于正 Gamma 阻尼区。"
       ],
       "watchNext": "稳态观察：盯 SKEW 是否冲上 160 及个股 P/C 是否率先抬头突破 0.68（先遣预警信号）。",
       "redLines": [],
@@ -51,10 +51,10 @@
         "pcEquity": 0.44,
         "pcTotal": 0.61,
         "pcIndex": 0.74,
-        "spxGex": 39.73,
-        "dealerGamma": 5.35,
-        "netDelta": 68.15,
-        "gammaFlip": 7334.9
+        "spxGex": 39.55,
+        "dealerGamma": 5.32,
+        "netDelta": 67.64,
+        "gammaFlip": 7351.0
       },
       "verification": {
         "spxRet1d": null,

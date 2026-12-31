@@ -1,19 +1,66 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2026-12-30T03:14:57Z",
-  "latestDate": "2026-12-29",
+  "updatedAtUtc": "2026-12-31T03:25:00Z",
+  "latestDate": "2026-12-30",
   "stats": {
-    "totalDays": 114,
+    "totalDays": 115,
     "stageCounts": {
       "1": 67,
-      "2": 35,
+      "2": 36,
       "3": 9,
       "4": 3
     },
-    "transitionCount": 23,
-    "fullChainDays": 20
+    "transitionCount": 24,
+    "fullChainDays": 21
   },
   "entries": [
+    {
+      "date": "2026-12-30",
+      "stage": 2,
+      "stageTitle": "阶段二：拥挤见顶与先遣撤退期",
+      "color": "amber",
+      "macroDefense": false,
+      "stageChanged": true,
+      "prevStage": 1,
+      "streakDays": 1,
+      "stressScore": 10,
+      "stressDelta": 7,
+      "stressPartial": false,
+      "hasDealerData": true,
+      "headline": "阶段拐点：由阶段一升级至「阶段二：拥挤见顶与先遣撤退期」，综合压力 10/100（较前日 +7）。",
+      "drivers": [
+        "波动率与期限：VIX 16.82、VVIX 85.2，VIX/VIX3M=0.88（正常升水）。",
+        "离散与期权流量：VIXEQ/VIX=2.45（DSPX 37.6）；CBOE 个股/全市场/指数 P/C 为 0.63 / 0.98 / 1.08。",
+        "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7329.5) 2 点，SPX GEX +0.8$B、Dealer Gamma +0.10$B、Net Delta 流 +45.4$B，处于正 Gamma 阻尼区。"
+      ],
+      "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
+      "redLines": [],
+      "newlyTriggered": [],
+      "clearedRedLines": [],
+      "metrics": {
+        "spx": 7331.44,
+        "spxChgPct": -0.84,
+        "nvda": 136.67,
+        "vix": 16.82,
+        "vvix": 85.18,
+        "vixVxv": 0.88,
+        "vix9dVix": 0.88,
+        "vixeqVix": 2.45,
+        "dspx": 37.59,
+        "skew": 149.14,
+        "pcEquity": 0.63,
+        "pcTotal": 0.98,
+        "pcIndex": 1.08,
+        "spxGex": 0.75,
+        "dealerGamma": 0.1,
+        "netDelta": 45.41,
+        "gammaFlip": 7329.5
+      },
+      "verification": {
+        "spxRet1d": null,
+        "spxRet5d": null
+      }
+    },
     {
       "date": "2026-12-29",
       "stage": 1,
@@ -57,7 +104,7 @@
         "gammaFlip": 7334.1
       },
       "verification": {
-        "spxRet1d": null,
+        "spxRet1d": -0.84,
         "spxRet5d": null
       }
     },
@@ -246,7 +293,7 @@
       },
       "verification": {
         "spxRet1d": 0.82,
-        "spxRet5d": null
+        "spxRet5d": 0.18
       }
     },
     {

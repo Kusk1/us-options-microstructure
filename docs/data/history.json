@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updatedAtUtc": "2027-01-01T03:30:56Z",
+  "updatedAtUtc": "2027-01-02T03:05:01Z",
   "latestDate": "2026-12-31",
   "count": 116,
   "records": [
@@ -2896,10 +2896,10 @@
       "pcEquity": 0.55,
       "pcTotal": 0.95,
       "pcIndex": 1.15,
-      "spxGex": 0.65,
+      "spxGex": 0.64,
       "dealerGamma": 0.09,
       "netDelta": 0.16,
-      "gammaFlip": 7250.3,
+      "gammaFlip": 7260.7,
       "stressScore": 13,
       "stressPartial": false,
       "stage": 2

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "asOfDate": "2026-12-31",
-  "fetchedAtUtc": "2027-01-01T03:30:56Z",
+  "fetchedAtUtc": "2027-01-02T03:05:01Z",
   "spxSpot": 7265.61,
   "stressScore": 13,
   "stressPartial": false,
@@ -28,7 +28,7 @@
     "drivers": [
       "波动率与期限：VIX 17.69、VVIX 88.2，VIX/VIX3M=0.89（正常升水）。",
       "离散与期权流量：VIXEQ/VIX=2.38（DSPX 38.2）；CBOE 个股/全市场/指数 P/C 为 0.55 / 0.95 / 1.15。",
-      "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7250.3) 15 点，SPX GEX +0.7$B、Dealer Gamma +0.09$B、Net Delta 流 +0.2$B，处于正 Gamma 阻尼区。"
+      "做市商敞口（期权链自算）：SPX 现价高于 Gamma Flip(7260.7) 5 点，SPX GEX +0.6$B、Dealer Gamma +0.09$B、Net Delta 流 +0.2$B，处于正 Gamma 阻尼区。"
     ],
     "watchNext": "临界观察：盯 VIX 是否突破 26~28、VIX/VIX3M 是否倒挂破 1.00，以及标普是否跌破 Gamma Flip 触发负反馈。",
     "redLines": [],
@@ -48,10 +48,10 @@
       "pcEquity": 0.55,
       "pcTotal": 0.95,
       "pcIndex": 1.15,
-      "spxGex": 0.65,
+      "spxGex": 0.64,
       "dealerGamma": 0.09,
       "netDelta": 0.16,
-      "gammaFlip": 7250.3
+      "gammaFlip": 7260.7
     },
     "verification": {
       "spxRet1d": null,
@@ -70,7 +70,7 @@
     "pcEquity": 0.55,
     "pcTotal": 0.95,
     "pcIndex": 1.15,
-    "spxGex": 0.65,
+    "spxGex": 0.64,
     "dealerGamma": 0.09,
     "netDelta": 0.16
   },
@@ -79,13 +79,13 @@
     "vix9d": 15.28,
     "vix3m": 19.8,
     "spx": 7265.61,
-    "gammaFlip": 7250.3,
+    "gammaFlip": 7260.7,
     "callWall": 7700,
-    "putWall": 6750,
-    "callGex": 0.75,
+    "putWall": 7100,
+    "callGex": 0.74,
     "putGex": -0.1,
-    "gexPer1PtM": 9.0,
-    "validContracts": 9179,
+    "gexPer1PtM": 8.8,
+    "validContracts": 9206,
     "totalContracts": 19376
   },
   "strikeProfile": [
@@ -141,7 +141,7 @@
       "strike": 6950,
       "callGex": 0.0,
       "putGex": -0.0,
-      "netGex": 0.0
+      "netGex": -0.0
     },
     {
       "strike": 6975,
@@ -153,7 +153,7 @@
       "strike": 7000,
       "callGex": 0.0,
       "putGex": -0.0,
-      "netGex": -0.0
+      "netGex": 0.0
     },
     {
       "strike": 7025,
@@ -437,7 +437,7 @@
       "note": "官方指数 Put/Call 成交量比"
     },
     "spxGex": {
-      "value": 0.65,
+      "value": 0.64,
       "unit": "$B / 1%变动",
       "obsDate": "2026-12-31",
       "source": "OpenBB ^SPX 期权链 → Black-Scholes 自算",
